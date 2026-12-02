@@ -68,7 +68,7 @@ When Level 3 negotiation triggers, a live countdown timer appears in chat:
 - `⏰ Deal expires in 9:47` (amber)
 - Turns orange at 5 minutes
 - Turns red + pulses at 1 minute
-- Creates real FOMO — judges watching the demo feel the urgency themselves
+- Creates real urgency at the moment of decision
 
 ### Post-Purchase Follow-up
 

@@ -65,7 +65,7 @@ class TestCalculateStackedDeal:
         assert deal["emi_on_net_price"]["monthly_installment_paisa"] == pytest.approx(472217, abs=1)
 
     def test_stacked_deal_daily_cost_matches_docs(self, hdfc_18m_scheme, offers):
-        """Daily cost matches CLAUDE.md '₹157/day' example."""
+        """Daily cost is the '₹157/day' case."""
         deal = calculate_stacked_deal(8999900, offers, hdfc_18m_scheme)
         daily = deal["emi_on_net_price"]["daily_cost_paisa"]
         assert daily // 100 == 157

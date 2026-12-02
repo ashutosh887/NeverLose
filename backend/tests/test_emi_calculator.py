@@ -19,10 +19,10 @@ class TestComputeMonthlyEmi:
         assert result == pytest.approx(472217, abs=1)
 
     def test_no_cost_emi_daily_cost(self):
-        """Daily cost from the ₹84,999 / 18m case matches CLAUDE.md example."""
+        """Daily cost from the ₹84,999 / 18m case is ₹157/day."""
         monthly = _compute_monthly_emi(8499900, 0, 18)
         daily = monthly // 30
-        # CLAUDE.md: "₹157/day"
+        # expected: "₹157/day"
         assert daily // 100 == 157  # 15740 paisa = ₹157.40
 
     def test_interest_bearing_emi_positive(self):
